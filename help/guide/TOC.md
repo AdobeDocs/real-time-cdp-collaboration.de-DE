@@ -2,9 +2,9 @@
 user-guide-title: Real-Time CDP Collaboration
 breadcrumb-title: Real-Time CDP Collaboration
 user-guide-description: Adobe Real-Time CDP Collaboration ermöglicht eine nahtlose und sichere Datenfreigabe und Zusammenarbeit zwischen Werbetreibenden und Publishern und stellt in Echtzeit Erkenntnisse zu Zielgruppen und personalisierte Marketing-Strategien bereit.
-source-git-commit: 5ad6bc22bc2070de9adc9ce6256113aaeeac8fce
+source-git-commit: 7868742d243ee31b58eb27020881159c94e96661
 workflow-type: tm+mt
-source-wordcount: '283'
+source-wordcount: '289'
 ht-degree: 32%
 ---
 
@@ -37,7 +37,7 @@ ht-degree: 32%
   * [Verwalten von Datenverbindungen](./setup/manage-data-connection.md)
   * [Einrichten und Verwalten der Identitätsauflösung](./setup/identity-resolution.md)
   * [Verfolgen Ihrer Kreditnutzungsaktivität](/help/guide/setup/my-activity.md)
-  * {hide-from-toc}[Identity-Überleitungen](./setup/identity-crosswalk.md)
+  * {hide-from-toc}[Identitäts-Crosswalks](./setup/identity-crosswalk.md)
   * [Hinzufügen und Verwalten von Messdaten](./setup/onboard-measurement-data.md)
   * Source-Werbegefährdungen (Anzeigenprotokolle) {#source-adlogs}
     * [Konfigurieren von GCS für die Beschaffung von Werbematerialien](./setup/configure-gcs-adlog-sourcing.md)
@@ -61,13 +61,13 @@ ht-degree: 32%
   * [Verwalten von Projekten](./collaborate/manage-projects.md)
   * Collaborator-Verbindungen {#collaborator-connections}
     * [Entdecken](./collaborate/discover.md)
-    * {hide-from-toc}[(Beta) Erweitern](./collaborate/expand.md)
+    * {hide-from-toc}[(Beta) erweitern](./collaborate/expand.md)
     * [Aktivieren](./collaborate/activate.md)
     * [Maßnahme](./collaborate/measure.md)
   * Advertising Platform-Verbindungen {#ad-platform-connections}
     * [Amazon Marketing Cloud](/help/guide/collaborate/advertising-platforms/amc.md)
     * [Erstellen von AMC-Messberichten](./collaborate/advertising-platforms/amc-measure.md)
-    * {hide-from-toc}[The Trade Desk Profile Enrichment (Alpha)](./collaborate/advertising-platforms/trade-desk-profile-enrichment.md)
+    * {hide-from-toc}[The Trade Desk-Profilanreicherung (Alpha)](./collaborate/advertising-platforms/trade-desk-profile-enrichment.md)
 * Ziele {#destinations}
   * [Übersicht](/help/guide/destinations/overview.md)
   * [Konfigurieren und Verwalten von Cloud-Speicher-Zielen](./destinations/manage-destinations.md)
@@ -78,6 +78,7 @@ ht-degree: 32%
   * [Überblick](/help/guide/permissions/overview.md)
   * [Verwalten des Benutzerzugriffs](./permissions/manage-user-access.md)
   * [Verwalten von Rollen](./permissions/manage-roles.md)
+  * {hide-from-toc}[Einrichten des kontobasierten Rollenzugriffs](./permissions/account-based-role-access.md)
 * Referenz {#reference}
   * [Häufige Fragen und Tipps zur Fehlerbehebung](./faqs/common-questions.md)
   * {hide-from-toc}[Glossar](./glossary.md)
