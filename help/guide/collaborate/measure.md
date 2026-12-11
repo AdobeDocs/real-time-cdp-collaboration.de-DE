@@ -27,7 +27,7 @@ ht-degree: 5%
 
 >[!IMPORTANT]
 >
->Der Arbeitsbereich **[!UICONTROL Messen]** ist nur verfügbar, wenn der Anwendungsfall **Messen** während des Verbindungsprozesses [ aktiviert wurde](../connect/establishing-connections.md#connection-settings). Weitere Informationen zu Anwendungsfällen finden Sie im Handbuch [Projekte verwalten](./manage-projects.md#project-use-cases).
+>Der Arbeitsbereich **[!UICONTROL Messen]** ist nur verfügbar, wenn der Anwendungsfall **Messen** während des Verbindungsprozesses [&#x200B; aktiviert wurde](../connect/establishing-connections.md#connection-settings). Weitere Informationen zu Anwendungsfällen finden Sie im Handbuch [Projekte verwalten](./manage-projects.md#project-use-cases).
 
 Erfahren Sie mehr über die verfügbaren Berichte in Adobe Real-Time CDP Collaboration und lernen Sie, wie Sie die Leistung Ihrer Marketing-Kampagnen kanalübergreifend messen und analysieren können.
 
@@ -244,7 +244,7 @@ Als Advertiser können Sie zusätzlich zur **[!UICONTROL Kampagnenübersicht]** 
 Wenn Sie **[!UICONTROL Attribution]** als Berichtstyp auswählen, wird ein Konfigurationsabschnitt **[!UICONTROL Attribution]** mit zusätzlichen erforderlichen Einstellungen angezeigt:
 
 * **Lookback-Fenster in Tagen**: Legt fest, wie weit der Bericht vor jeder Konversion Kampagnen-Impressions berücksichtigt. Nur Impressionen innerhalb dieses Zeitraums sind für eine Attributions-Gutschrift geeignet.
-* **Konversionsereignisse**: Gibt an, welche Konversionsaktionen Sie messen möchten, z. B. Käufe oder Anmeldungen. Diese Ereignisse müssen vorab eingerichtet werden, wenn Sie Ihre Messdaten](../setup/onboard-measurement-data.md#add-conversion-event) [ in Collaboration beziehen.
+* **Konversionsereignisse**: Gibt an, welche Konversionsaktionen Sie messen möchten, z. B. Käufe oder Anmeldungen. Diese Ereignisse müssen vorab eingerichtet werden, wenn Sie Ihre Messdaten[&#128279;](../setup/onboard-measurement-data.md#add-conversion-event)  in Collaboration beziehen.
 
 Geben Sie zunächst einen Wert für das Feld **[!UICONTROL Lookback-Fenster in Tagen]** ein oder passen Sie ihn mit den Optionen zum Erhöhen/Verringern an.
 
