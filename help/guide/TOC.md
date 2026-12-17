@@ -2,10 +2,10 @@
 user-guide-title: Real-Time CDP Collaboration
 breadcrumb-title: Real-Time CDP Collaboration
 user-guide-description: Adobe Real-Time CDP Collaboration ermöglicht eine nahtlose und sichere Datenfreigabe und Zusammenarbeit zwischen Werbetreibenden und Publishern und stellt in Echtzeit Erkenntnisse zu Zielgruppen und personalisierte Marketing-Strategien bereit.
-source-git-commit: 7868742d243ee31b58eb27020881159c94e96661
+source-git-commit: f797bc656d9ad89b480c42bf4b7d221a4548fa2a
 workflow-type: tm+mt
-source-wordcount: '289'
-ht-degree: 32%
+source-wordcount: '293'
+ht-degree: 31%
 ---
 
 # Real-Time CDP Collaboration {#using}
@@ -21,6 +21,7 @@ ht-degree: 32%
 * Setup {#setup}
   * [Überblick über den Einrichtungsabschnitt](./setup/setup-overview.md)
   * [Onboarding und Verwalten Ihres Kontos](./setup/onboard-account.md)
+  * {hide-from-toc}[Übergeordnete und untergeordnete Konten](./setup/create-child-account.md)
   * {hide-from-toc}[Zielgruppen - Übersicht](./setup/audiences-overview.md)
   * Source und Verwalten von Audiences {#source-audiences}
     * [Quellen – Übersicht](./setup/source-overview.md)
@@ -69,7 +70,7 @@ ht-degree: 32%
     * [Erstellen von AMC-Messberichten](./collaborate/advertising-platforms/amc-measure.md)
     * {hide-from-toc}[The Trade Desk-Profilanreicherung (Alpha)](./collaborate/advertising-platforms/trade-desk-profile-enrichment.md)
 * Ziele {#destinations}
-  * [Übersicht](/help/guide/destinations/overview.md)
+  * [Überblick](/help/guide/destinations/overview.md)
   * [Konfigurieren und Verwalten von Cloud-Speicher-Zielen](./destinations/manage-destinations.md)
   * [Cloud-Speicher-Zielanforderungen](./destinations/cloud-storage-destination-requirements.md)
   * [Konfigurieren von Adobe Experience Platform als Ziel](./destinations/experience-platform.md)
